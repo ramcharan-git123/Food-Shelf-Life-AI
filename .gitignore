@@ -61,3 +61,5 @@ outputs/*.txt
 
 # Model cache (usually in ~/.cache/huggingface/)
 .cache/
+.env.txt
+
