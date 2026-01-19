@@ -1,0 +1,37 @@
+Milk should be stored at 4°C in a refrigerator and consumed within 2 days.
+Cooked rice spoils within 6 hours in hot climates if not refrigerated.
+Raw meat must be stored below 4°C and separated from vegetables.
+Leafy vegetables spoil faster in humid conditions and should be refrigerated.
+Potatoes should be stored in a cool, dark, dry place.
+Bread spoils faster in humid weather and should be kept airtight.
+Cooked chicken should be refrigerated within 2 hours of cooking and consumed within 3-4 days.
+Fresh fish must be stored at 0-2°C and consumed within 1-2 days.
+Eggs should be stored in the refrigerator at 4°C and consumed within 3-5 weeks.
+Cheese should be stored in the refrigerator at 4°C in airtight containers.
+Yogurt can be stored in the refrigerator for 1-2 weeks past the expiration date.
+Cooked pasta should be refrigerated and consumed within 3-5 days.
+Leftover soup should be refrigerated within 2 hours and consumed within 3-4 days.
+Bananas should be stored at room temperature until ripe, then refrigerated.
+Apples can be stored in the refrigerator for 1-2 months.
+Tomatoes should be stored at room temperature, not in the refrigerator.
+Onions and garlic should be stored in a cool, dry, dark place with good ventilation.
+Cooked beans should be refrigerated and consumed within 3-5 days.
+Cooked vegetables should be refrigerated and consumed within 3-4 days.
+Raw ground meat should be cooked or frozen within 1-2 days of purchase.
+Fresh poultry should be cooked or frozen within 1-2 days of purchase.
+Deli meats should be consumed within 3-5 days after opening.
+Mayonnaise-based salads should be refrigerated and consumed within 3-4 days.
+Cooked rice left at room temperature for more than 2 hours should be discarded.
+Seafood should never be left at room temperature for more than 1 hour.
+Frozen foods should be stored at -18°C or below.
+Ice cream should be stored in the freezer at -15°C or below.
+Cooked leftovers should be cooled quickly and refrigerated within 2 hours.
+Food stored in hot climates requires stricter temperature controls and shorter storage times.
+Food in humid climates is more susceptible to bacterial growth and spoilage.
+Dry storage is ideal for grains, pasta, and canned goods at room temperature.
+Airtight containers prevent contamination and extend shelf life for many foods.
+Open containers of food should be covered and refrigerated immediately.
+Food should be stored separately to prevent cross-contamination.
+High-risk foods like meat, dairy, and cooked dishes require refrigeration.
+Room temperature storage is only safe for certain foods like bread, fruits, and vegetables.
+Proper packaging extends shelf life by preventing moisture loss and contamination.
